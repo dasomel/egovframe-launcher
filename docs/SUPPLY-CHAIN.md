@@ -1,12 +1,12 @@
 # Supply Chain
 
-Last updated: 2026-09-24. Tracks GitHub issue #1 (Narwhal #165 applied to this repo).
+Last updated: 2026-12-15. Tracks GitHub issue #1 (Narwhal #165 applied to this repo).
 
 ## Inputs inventory
 
 | Input | Pin | Notes |
 | :--- | :--- | :--- |
-| Go toolchain | `1.26.5` (exact) | `.github/workflows/build.yml`, `actions/setup-go` |
+| Go toolchain | `1.26.11` (exact; `launcher/go.mod` `go` directive matches) | `.github/workflows/build.yml`, `actions/setup-go` |
 | gofumpt | `v0.12.0` (exact) | installed via `go install mvdan.cc/gofumpt@v0.12.0` |
 | GitHub Actions | full commit SHA + `# vX.Y.Z` comment | every `uses:` in `.github/workflows/*.yml` |
 | Runner images | `macos-15` (build/test), `ubuntu-24.04` (release, dependency review) | fixed image labels, no `-latest` |
